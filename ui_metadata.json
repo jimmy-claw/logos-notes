@@ -1,0 +1,13 @@
+{
+    "name": "note_ui",
+    "version": "0.1.0",
+    "description": "Notes UI plugin",
+    "author": "TODO: Your Name",
+    "type": "ui",
+    "category": "general",
+    "dependencies": ["note_module"],
+    "main": {
+        "linux-amd64": "note_ui.so"
+    },
+    "manifestVersion": "0.1.0"
+}

@@ -1,0 +1,2 @@
+/home/jimmy/logos-notes/build-module/note_module_plugin_autogen/include/../UVLADIE3JM/moc_note_module.cpp.json
+/home/jimmy/logos-notes/build-module/note_module_plugin_autogen/include/../UVLADIE3JM/moc_note_module_plugin.cpp.json
